@@ -1,4 +1,4 @@
-# 🕺 BOOMAN MOVES - AI Dance App
+# 🕺 BIG STEPPIN - AI Dance App
 
 **Tagline:** Dance to the Beat. Go Viral.
 
@@ -12,7 +12,7 @@ Create fire dance videos with exclusive Booman tracks. AI choreography suggestio
 - Pick exclusive Booman tracks (Baltimore Club, Hip-Hop, House)
 - Record dance videos with front-facing camera
 - AI detects beat drops and suggests moves in real-time
-- Auto-watermarked with @BOOMANMOVES branding
+- Auto-watermarked with @BIGSTEPPIN branding
 - One-tap share to TikTok, Instagram, Twitter
 
 **For DJ BOOMAN:**
@@ -152,7 +152,7 @@ git push
 vercel
 ```
 
-**Domain:** `boomanmoves.com` or `moves.130mode.com`
+**Domain:** `bigsteppin.com` or `steppin.130mode.com`
 
 ---
 
@@ -188,7 +188,7 @@ vercel
 - TikTok (started as lip-sync app)
 - Triller (music video app, valued at $5B)
 
-**Booman Moves can be the next one.** 🚀
+**Big Steppin can be the next one.** 🚀
 
 ---
 

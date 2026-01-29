@@ -256,7 +256,7 @@ export default function CreatePage() {
               
               {/* Watermark */}
               <div className="absolute bottom-4 right-4 bg-black/50 backdrop-blur-sm px-4 py-2 rounded-lg">
-                <p className="text-white font-bold text-sm">@BOOMANMOVES</p>
+                <p className="text-white font-bold text-sm">@BIGSTEPPIN</p>
               </div>
             </div>
 

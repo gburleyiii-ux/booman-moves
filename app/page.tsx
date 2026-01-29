@@ -20,7 +20,7 @@ export default function HomePage() {
           <div className="flex items-center justify-center gap-3 mb-8">
             <Zap className="w-16 h-16 text-pink-500" />
             <h1 className="text-7xl font-black italic bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400">
-              BOOMAN MOVES
+              BIG STEPPIN
             </h1>
           </div>
 
@@ -136,7 +136,7 @@ export default function HomePage() {
       {/* Footer */}
       <footer className="border-t border-white/10 py-8">
         <div className="max-w-7xl mx-auto px-6 text-center text-purple-300 text-sm">
-          <p>© 2026 Booman Moves. Powered by DJ BOOMAN × 130 MODE.</p>
+          <p>© 2026 Big Steppin. Powered by DJ BOOMAN × 130 MODE.</p>
           <div className="flex justify-center gap-6 mt-4">
             <a href="#" className="hover:text-pink-400 transition-colors">Terms</a>
             <a href="#" className="hover:text-pink-400 transition-colors">Privacy</a>

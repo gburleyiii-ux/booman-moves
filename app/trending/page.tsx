@@ -22,7 +22,7 @@ export default function TrendingPage() {
           <Link href="/" className="flex items-center gap-2">
             <Zap className="w-8 h-8 text-pink-500" />
             <span className="text-2xl font-black bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-500">
-              BOOMAN MOVES
+              BIG STEPPIN
             </span>
           </Link>
           <Link
